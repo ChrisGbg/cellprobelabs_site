@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Cellprobe Labs"
+  description="Advanced battery characterization and electronics automation testing."
+>
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 backdrop-blur-sm bg-[#0a0a0a]/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="5" width="20" height="12" rx="2" stroke="#00d4ff" stroke-width="1.5"/>
+          <rect x="21" y="8" width="2" height="6" rx="1" fill="#00d4ff"/>
+          <path d="M7 11h4l-2 3 4-4h-4l2-3-4 4z" fill="#00d4ff"/>
+        </svg>
+        <span class="text-[#f0f0f0] font-semibold tracking-tight text-base">
+          Cellprobe <span class="text-[#00d4ff]">Labs</span>
+        </span>
+      </a>
+      <nav class="hidden sm:flex items-center gap-8">
+        <a href="#services" class="text-[#888] hover:text-[#f0f0f0] text-sm transition-colors duration-200">Services</a>
+        <a href="#technology" class="text-[#888] hover:text-[#f0f0f0] text-sm transition-colors duration-200">Technology</a>
+        <a href="#contact" class="text-[#888] hover:text-[#f0f0f0] text-sm transition-colors duration-200">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center justify-center px-6 pt-16">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 text-xs font-medium text-[#00d4ff] tracking-widest uppercase mb-8 px-3 py-1.5 border border-[#00d4ff]/20 rounded-full bg-[#00d4ff]/5">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#00d4ff] animate-pulse"></span>
+        Advanced Battery Characterization
+      </div>
+      <h1 class="text-5xl sm:text-7xl font-bold tracking-tight text-[#f0f0f0] leading-[1.05] mb-6">
+        Know your battery.<br />
+        <span class="text-[#00d4ff]">Down to the cell.</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-[#888] max-w-2xl mx-auto leading-relaxed mb-10">
+        Cellprobe Labs delivers precision testing and characterization for batteries and
+        energy storage — from common household cells to custom battery packs and embedded
+        electronics systems.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#services"
+          class="w-full sm:w-auto px-7 py-3.5 bg-[#00d4ff] text-[#0a0a0a] font-semibold text-sm rounded-lg hover:bg-[#0099bb] transition-colors duration-200"
+        >
+          Explore services
+        </a>
+        <a
+          href="#contact"
+          class="w-full sm:w-auto px-7 py-3.5 border border-white/10 text-[#f0f0f0] font-medium text-sm rounded-lg hover:border-white/20 hover:bg-white/5 transition-colors duration-200"
+        >
+          Get in touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-28 px-6 bg-[#0a0a0a]">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-16">
+        <p class="text-xs font-semibold tracking-widest uppercase text-[#00d4ff] mb-3">Services</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#f0f0f0] max-w-xl leading-tight">
+          What we measure, we understand.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Card 1 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Capacity Characterization</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Full discharge-cycle capacity testing across all common chemistries —
+            alkaline, NiMH, lithium, and rechargeable formats. Repeatable, calibrated results.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Internal Resistance & Health</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Pinpoint aging, cell imbalance, and degradation before they cause failures.
+            Impedance profiling and state-of-health reporting included.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Cycle Life Testing</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Automated charge/discharge cycling to model real-world longevity.
+            Capacity fade curves, cycle count thresholds, and end-of-life prediction.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Battery Pack Analysis</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Multi-cell pack evaluation including cell matching, balancing assessment,
+            and overall pack performance under configurable load profiles.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Electronics Automation</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Custom automated test rigs for electronics characterization — current profiling,
+            voltage monitoring, and data logging for embedded and IoT hardware.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="group p-7 rounded-xl bg-[#111] border border-white/5 hover:border-[#00d4ff]/20 hover:bg-[#00d4ff]/5 transition-all duration-300">
+          <div class="w-10 h-10 rounded-lg bg-[#00d4ff]/10 flex items-center justify-center mb-5">
+            <svg class="w-5 h-5 text-[#00d4ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-[#f0f0f0] font-semibold text-base mb-2">Test Reports</h3>
+          <p class="text-[#888] text-sm leading-relaxed">
+            Structured test reports with raw data, charts, and actionable conclusions.
+            Suitable for product development, supplier qualification, and compliance documentation.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY -->
+  <section id="technology" class="py-28 px-6 bg-[#0d0d0d]">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-xs font-semibold tracking-widest uppercase text-[#00d4ff] mb-3">Technology</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#f0f0f0] leading-tight mb-6">
+            Precision instruments.<br />Real-world conditions.
+          </h2>
+          <p class="text-[#888] leading-relaxed mb-5">
+            Our test platform is purpose-built for accuracy. Controlled discharge currents,
+            high-resolution voltage sampling, and thermal monitoring give a complete picture
+            of battery behaviour — not just a number.
+          </p>
+          <p class="text-[#888] leading-relaxed mb-8">
+            Measurements are logged continuously and stored for offline analysis. Every test
+            produces a complete time-series dataset alongside a summary report.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            {['All battery chemistries', 'Custom load profiles', 'High-resolution sampling', 'Cloud data storage', 'Automated cycling'].map(tag => (
+              <span class="text-xs text-[#00d4ff] border border-[#00d4ff]/20 px-3 py-1 rounded-full bg-[#00d4ff]/5">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+        <div class="relative">
+          <div class="rounded-2xl border border-white/5 bg-[#111] p-8 font-mono text-xs leading-7">
+            <div class="flex items-center gap-2 mb-6">
+              <div class="w-3 h-3 rounded-full bg-red-500/60"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-500/60"></div>
+              <div class="w-3 h-3 rounded-full bg-green-500/60"></div>
+              <span class="ml-2 text-[#555] text-xs">cellprobe — live session</span>
+            </div>
+            <div class="space-y-1 text-[#555]">
+              <p><span class="text-[#00d4ff]">→</span> <span class="text-[#888]">Cell:</span> <span class="text-[#f0f0f0]">AA NiMH 2500 mAh</span></p>
+              <p><span class="text-[#00d4ff]">→</span> <span class="text-[#888]">Profile:</span> <span class="text-[#f0f0f0]">0.2C constant discharge</span></p>
+              <p><span class="text-[#00d4ff]">→</span> <span class="text-[#888]">Cutoff:</span> <span class="text-[#f0f0f0]">1.000 V</span></p>
+              <div class="my-3 border-t border-white/5"></div>
+              <p><span class="text-[#888]">t =</span> <span class="text-[#f0f0f0]">00:47:12</span></p>
+              <p><span class="text-[#888]">V =</span> <span class="text-[#f0f0f0]">1.241 V</span></p>
+              <p><span class="text-[#888]">I =</span> <span class="text-[#f0f0f0]">500.1 mA</span></p>
+              <p><span class="text-[#888]">Cap =</span> <span class="text-[#00d4ff] font-semibold">393.5 mAh</span></p>
+              <div class="my-3 border-t border-white/5"></div>
+              <p class="text-[#555]">Uploading to cloud… <span class="text-green-400">✓</span></p>
+            </div>
+          </div>
+          <div class="absolute -inset-px rounded-2xl bg-[#00d4ff]/5 blur-xl -z-10"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-28 px-6 bg-[#0a0a0a]">
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="text-xs font-semibold tracking-widest uppercase text-[#00d4ff] mb-3">Contact</p>
+      <h2 class="text-3xl sm:text-4xl font-bold text-[#f0f0f0] mb-5">
+        Ready to test?
+      </h2>
+      <p class="text-[#888] leading-relaxed mb-10">
+        Tell us what you need characterized. We'll get back to you with an approach
+        and a quote — usually within one business day.
+      </p>
+      <a
+        href="mailto:info@cellprobelabs.com"
+        class="inline-flex items-center gap-2.5 px-8 py-4 bg-[#00d4ff] text-[#0a0a0a] font-semibold rounded-lg hover:bg-[#0099bb] transition-colors duration-200"
+      >
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+        </svg>
+        info@cellprobelabs.com
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-8 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-[#555]">
+      <span>© 2026 Cellprobe Labs / Aspman Consulting AB</span>
+      <span class="flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#00d4ff]"></span>
+        Advanced battery characterization
+      </span>
+    </div>
+  </footer>
+</BaseLayout>
